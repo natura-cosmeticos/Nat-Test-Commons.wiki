@@ -2,8 +2,14 @@
 
 | Name | Summary |
 |---|---|
-| [net.natura.testcommons.actions](https://github.com/natura-cosmeticos/Nat-Test-Commons/wiki/net.natura.testcommons.actions) | Espresso custom actions |
-| [net.natura.testcommons.assertions](net.natura.testcommons.assertions/index.md) | Espresso custom assertions |
-| [net.natura.testcommons.extensions](net.natura.testcommons.extensions/index.md) | JUnit5 extensions |
-| [net.natura.testcommons.matchers](net.natura.testcommons.matchers/index.md) | Hamcrest matchers |
-| [net.natura.testcommons.rules](net.natura.testcommons.rules/index.md) | JUnit4 rules |
+| [net.natura.testcommons.actions][1] | Espresso custom actions |
+| [net.natura.testcommons.assertions][2] | Espresso custom assertions |
+| [net.natura.testcommons.extensions][3] | JUnit5 extensions |
+| [net.natura.testcommons.matchers][4] | Hamcrest matchers |
+| [net.natura.testcommons.rules][5] | JUnit4 rules |
+
+[1]: https://github.com/natura-cosmeticos/Nat-Test-Commons/wiki/net.natura.testcommons.actions
+[2]: https://github.com/natura-cosmeticos/Nat-Test-Commons/wiki/net.natura.testcommons.assertions
+[3]: https://github.com/natura-cosmeticos/Nat-Test-Commons/wiki/net.natura.testcommons.assertions
+[4]: https://github.com/natura-cosmeticos/Nat-Test-Commons/wiki/net.natura.testcommons.assertions
+[5]: https://github.com/natura-cosmeticos/Nat-Test-Commons/wiki/net.natura.testcommons.assertions
