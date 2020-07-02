@@ -2,7 +2,7 @@
 
 `fun typeValueInTextField(text: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`): ViewAction`
 
-Set a value to the EditText inside the [TextField][2].
+Set a value to the EditText inside the [TextField][1].
 
 Example usage:
 
