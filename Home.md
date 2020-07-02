@@ -10,6 +10,6 @@
 
 [1]: https://github.com/natura-cosmeticos/Nat-Test-Commons/wiki/net.natura.testcommons.actions
 [2]: https://github.com/natura-cosmeticos/Nat-Test-Commons/wiki/net.natura.testcommons.assertions
-[3]: https://github.com/natura-cosmeticos/Nat-Test-Commons/wiki/net.natura.testcommons.assertions
-[4]: https://github.com/natura-cosmeticos/Nat-Test-Commons/wiki/net.natura.testcommons.assertions
-[5]: https://github.com/natura-cosmeticos/Nat-Test-Commons/wiki/net.natura.testcommons.assertions
+[3]: https://github.com/natura-cosmeticos/Nat-Test-Commons/wiki/net.natura.testcommons.extensions
+[4]: https://github.com/natura-cosmeticos/Nat-Test-Commons/wiki/net.natura.testcommons.matchers
+[5]: https://github.com/natura-cosmeticos/Nat-Test-Commons/wiki/net.natura.testcommons.rules
