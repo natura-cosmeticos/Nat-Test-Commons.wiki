@@ -6,7 +6,7 @@ Checks if the TextField has a given text.
 
 Example usage:
 
-```
+```kotlin
 onView(withId(R.id.the_textfield_id)).check(hasValueInTextField("my text"))
 ```
 
