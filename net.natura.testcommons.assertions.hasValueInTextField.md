@@ -1,0 +1,15 @@
+# hasValueInTextField
+
+`fun hasValueInTextField(expectedText: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`): ViewAssertion`
+
+Checks if the TextField has a given text.
+
+Example usage:
+
+```
+onView(withId(R.id.the_textfield_id)).check(hasValueInTextField("my text"))
+```
+
+### Parameters
+
+`expectedText` - The text that is expected to be displayed as content.
