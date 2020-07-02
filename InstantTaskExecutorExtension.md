@@ -7,7 +7,7 @@ a different one which executes each task synchronously.
 
 Example usage:
 
-```
+```kotlin
 @ExtendWith(InstantTaskExecutorExtension::class)
 class MyViewModelTest {
 }
