@@ -4,4 +4,6 @@
 
 | Name | Summary |
 |---|---|
-| [hasErrorInTextField](has-error-in-text-field.md) | Checks if the TextField is in error state and displays a given error.`fun hasErrorInTextField(expectedText: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`): ViewAssertion` |
+| [hasErrorInTextField][1] | Checks if the TextField is in error state and displays a given error.`fun hasErrorInTextField(expectedText: `[`String`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)`): ViewAssertion` |
+
+[1]: https://github.com/natura-cosmeticos/Nat-Test-Commons/wiki/hasErrorInTextField
