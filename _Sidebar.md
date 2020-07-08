@@ -7,6 +7,7 @@
     * [hasValueInTextField][10]
   * [Extensions][4]
     * [InstantTaskExecutionExtension][11]
+    * [KoinExtension][15]
   * [Matchers][5]
     * [withDrawable][12]
   * [Rules][6]
@@ -27,3 +28,4 @@
 [12]: https://github.com/natura-cosmeticos/Nat-Test-Commons/wiki/net.natura.testcommons.matchers.withDrawable
 [13]: https://github.com/natura-cosmeticos/Nat-Test-Commons/wiki/net.natura.testcommons.rules.IntentsRule
 [14]: https://github.com/natura-cosmeticos/Nat-Test-Commons/wiki/net.natura.testcommons.rules.KoinRule
+[15]: https://github.com/natura-cosmeticos/Nat-Test-Commons/wiki/net.natura.testcommons.extensions.KoinExtension
