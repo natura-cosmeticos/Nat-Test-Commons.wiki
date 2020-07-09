@@ -46,4 +46,4 @@ class MyTest {
 
 | Name | Summary |
 |---|---|
-| [&lt;init&gt;](-init-.md) | `KoinExtension(injectedModule: Module)`<br>`KoinExtension(injectedModuleList: `[`List`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/-list/index.html)`<Module> = listOf())` |
+| &lt;init&gt; | `KoinExtension(injectedModule: Module)`<br>`KoinExtension(injectedModuleList: `[`List`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/-list/index.html)`<Module> = listOf())` |
