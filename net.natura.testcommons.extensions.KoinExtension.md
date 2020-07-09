@@ -24,7 +24,7 @@ Dynamic call:
 class MyTest {
     @JvmField
     @RegisterExtension
-    val koinExtension = KoinExtension(yourKoinModule)
+    val koinExtension = KoinExtension(listOf(koinModule1, koinModule2))
 }
 ```
 
@@ -38,4 +38,12 @@ class MyTest {
 
 ### Parameters
 
+`injectedModuleList` - List of modules that can be injected at start (optional);
+
 `injectedModule` - Module that can be injected at start (optional).
+
+### Constructors
+
+| Name | Summary |
+|---|---|
+| [&lt;init&gt;](-init-.md) | `KoinExtension(injectedModule: Module)`<br>`KoinExtension(injectedModuleList: `[`List`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/-list/index.html)`<Module> = listOf())` |
