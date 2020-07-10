@@ -1,6 +1,6 @@
 # CoroutinesExtension
 
-`@ExperimentalCoroutinesApi class CoroutinesTestExtension : BeforeEachCallback, AfterEachCallback`
+`@ExperimentalCoroutinesApi<br/>class CoroutinesTestExtension : BeforeEachCallback, AfterEachCallback`
 
 A JUnit5 test extension to allow testing coroutines that use the main dispatcher. Without this you'd run into
 "java.lang.IllegalStateException: Module with the Main dispatcher had failed to initialize. For tests
