@@ -1,7 +1,12 @@
 * [Home][1]
   * [Actions][2]
+    * [clickOnExpansionPanel][16]
+    * [collapseExpansionPanel][17]
+    * [expandExpansionPanel][18]
     * [typeValueInTextField][7]
   * [Assertions][3]
+    * [expansionPanelIsCollapsed][19]
+    * [expansionPanelIsExpanded][20]
     * [hasErrorInTextField][8]
     * [hasFooterInTextField][9]
     * [hasValueInTextField][10]
@@ -29,3 +34,13 @@
 [13]: https://github.com/natura-cosmeticos/Nat-Test-Commons/wiki/net.natura.testcommons.rules.IntentsRule
 [14]: https://github.com/natura-cosmeticos/Nat-Test-Commons/wiki/net.natura.testcommons.rules.KoinRule
 [15]: https://github.com/natura-cosmeticos/Nat-Test-Commons/wiki/net.natura.testcommons.extensions.KoinExtension
+[16]: https://github.com/natura-cosmeticos/Nat-Test-Commons/wiki/net.natura.testcommons.actions.clickOnExpansionPanel
+[17]: https://github.com/natura-cosmeticos/Nat-Test-Commons/wiki/net.natura.testcommons.actions.collapseExpansionPanel
+[18]: https://github.com/natura-cosmeticos/Nat-Test-Commons/wiki/net.natura.testcommons.actions.expandExpansionPanel
+[19]: https://github.com/natura-cosmeticos/Nat-Test-Commons/wiki/net.natura.testcommons.assertions.expansionPanelIsCollapsed
+[20]: https://github.com/natura-cosmeticos/Nat-Test-Commons/wiki/net.natura.testcommons.assertions.expansionPanelIsExpanded
+
+
+
+
+
