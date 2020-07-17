@@ -16,6 +16,7 @@
   * [Matchers][5]
     * [withDrawable][12]
   * [Rules][6]
+    * [CoroutinesRule][21]
     * [IntentsRule][13]
     * [KoinRule][14]
 
@@ -39,8 +40,4 @@
 [18]: https://github.com/natura-cosmeticos/Nat-Test-Commons/wiki/net.natura.testcommons.actions.expandExpansionPanel
 [19]: https://github.com/natura-cosmeticos/Nat-Test-Commons/wiki/net.natura.testcommons.assertions.expansionPanelIsCollapsed
 [20]: https://github.com/natura-cosmeticos/Nat-Test-Commons/wiki/net.natura.testcommons.assertions.expansionPanelIsExpanded
-
-
-
-
-
+[21]: https://github.com/natura-cosmeticos/Nat-Test-Commons/wiki/net.natura.testcommons.rules.CoroutinesRule
